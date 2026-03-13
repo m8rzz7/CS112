@@ -1,0 +1,98 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Launch BinarySearch",
+            "request": "launch",
+            "mainClass": "BinarySearch",
+            "projectName": "ClassCode_85f4407a"
+        },
+        {
+            "type": "java",
+            "name": "Launch CLL",
+            "request": "launch",
+            "mainClass": "CLL",
+            "projectName": "ClassCode_85f4407a"
+        },
+        {
+            "type": "java",
+            "name": "Launch DLL",
+            "request": "launch",
+            "mainClass": "DLL",
+            "projectName": "ClassCode_85f4407a"
+        },
+        {
+            "type": "java",
+            "name": "Launch DrunkenTurtles",
+            "request": "launch",
+            "mainClass": "DrunkenTurtles",
+            "projectName": "ClassCode_85f4407a"
+        },
+        {
+            "type": "java",
+            "name": "Launch FixedCapacityStackOfStrings",
+            "request": "launch",
+            "mainClass": "FixedCapacityStackOfStrings",
+            "projectName": "ClassCode_85f4407a"
+        },
+        {
+            "type": "java",
+            "name": "Launch LinkedList",
+            "request": "launch",
+            "mainClass": "LinkedList",
+            "projectName": "ClassCode_85f4407a"
+        },
+        {
+            "type": "java",
+            "name": "Launch LinkedQueue",
+            "request": "launch",
+            "mainClass": "LinkedQueue",
+            "projectName": "ClassCode_85f4407a"
+        },
+        {
+            "type": "java",
+            "name": "Launch LinkedQueueOfStrings",
+            "request": "launch",
+            "mainClass": "LinkedQueueOfStrings",
+            "projectName": "ClassCode_85f4407a"
+        },
+        {
+            "type": "java",
+            "name": "Launch LinkedStackOfStrings",
+            "request": "launch",
+            "mainClass": "LinkedStackOfStrings",
+            "projectName": "ClassCode_85f4407a"
+        },
+        {
+            "type": "java",
+            "name": "Launch ResizingArrayQueue",
+            "request": "launch",
+            "mainClass": "ResizingArrayQueue",
+            "projectName": "ClassCode_85f4407a"
+        },
+        {
+            "type": "java",
+            "name": "Launch ResizingArrayStackOfStrings",
+            "request": "launch",
+            "mainClass": "ResizingArrayStackOfStrings",
+            "projectName": "ClassCode_85f4407a"
+        },
+        {
+            "type": "java",
+            "name": "Launch Turtle",
+            "request": "launch",
+            "mainClass": "Turtle",
+            "projectName": "ClassCode_85f4407a"
+        }
+    ]
+}
